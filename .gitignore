@@ -1,0 +1,20 @@
+# Large executable
+AegisDFIR.exe
+
+# Backup files
+*.bak
+*.bak-before-update
+
+# Large disk images
+*.raw
+*.dd
+*.E01
+
+# Temporary files
+*.tmp
+*.log
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example

@@ -1,0 +1,717 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "aim_cli/1.0.0": {
+        "dependencies": {
+          "ArsenalRecon.ImageMounter": "3.13.368",
+          "Arsenal.ImageMounter": "1.0.0.0"
+        },
+        "runtime": {
+          "aim_cli.dll": {}
+        }
+      },
+      "ArsenalRecon.ImageMounter.Native/3.12.355": {
+        "runtimeTargets": {
+          "runtimes/win-arm/native/bzip2.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm/native/libaff4.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "2.0.2.1"
+          },
+          "runtimes/win-arm/native/libaff4_devio.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm/native/libewf.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-arm/native/libqcow.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-arm/native/raptor2.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "2.0.15.0"
+          },
+          "runtimes/win-arm/native/snappy.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "1.1.7.0"
+          },
+          "runtimes/win-arm/native/zlib.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "1.3.0.0"
+          },
+          "runtimes/win-arm/native/zlib1.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "1.2.11.0"
+          },
+          "runtimes/win-arm64/native/bzip2.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libaff4.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "2.0.2.1"
+          },
+          "runtimes/win-arm64/native/libaff4_devio.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libewf.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-arm64/native/libqcow.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-arm64/native/raptor2.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "2.0.15.0"
+          },
+          "runtimes/win-arm64/native/snappy.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.1.7.0"
+          },
+          "runtimes/win-arm64/native/zlib.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.3.0.0"
+          },
+          "runtimes/win-arm64/native/zlib1.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.2.11.0"
+          },
+          "runtimes/win-x64/native/bzip2.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libaff4.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "2.0.2.1"
+          },
+          "runtimes/win-x64/native/libaff4_devio.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libewf.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-x64/native/libqcow.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-x64/native/msvcp120.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "12.0.21005.1"
+          },
+          "runtimes/win-x64/native/msvcr120.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "12.0.21005.1"
+          },
+          "runtimes/win-x64/native/raptor2.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "2.0.15.0"
+          },
+          "runtimes/win-x64/native/snappy.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.1.7.0"
+          },
+          "runtimes/win-x64/native/zlib.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.3.0.0"
+          },
+          "runtimes/win-x64/native/zlib1.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.2.11.0"
+          },
+          "runtimes/win-x86/native/bzip2.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libaff4.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "2.0.2.1"
+          },
+          "runtimes/win-x86/native/libaff4_devio.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libewf.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-x86/native/libqcow.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.0.0.0"
+          },
+          "runtimes/win-x86/native/msvcp120.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "12.0.21005.1"
+          },
+          "runtimes/win-x86/native/msvcr120.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "12.0.21005.1"
+          },
+          "runtimes/win-x86/native/raptor2.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "2.0.15.0"
+          },
+          "runtimes/win-x86/native/snappy.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.1.7.0"
+          },
+          "runtimes/win-x86/native/zlib.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.3.0.0"
+          },
+          "runtimes/win-x86/native/zlib1.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.2.11.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Containers/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LTRData.DiscUtils.Dmg": "1.0.88",
+          "LTRData.DiscUtils.Iso9660": "1.0.88",
+          "LTRData.DiscUtils.Lvm": "1.0.88",
+          "LTRData.DiscUtils.OpticalDiscSharing": "1.0.88",
+          "LTRData.DiscUtils.Vdi": "1.0.88",
+          "LTRData.DiscUtils.Vhd": "1.0.88",
+          "LTRData.DiscUtils.Vhdx": "1.0.88",
+          "LTRData.DiscUtils.Vmdk": "1.0.88",
+          "LTRData.DiscUtils.Wim": "1.0.88",
+          "LTRData.DiscUtils.Xva": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Containers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Core/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Streams": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Dmg/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LzfseSharp": "2.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Dmg.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Fat/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Fat.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Iscsi/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Iscsi.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Iso9660/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Iso9660.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Lvm/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Lvm.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Net/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Net.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Nfs/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Nfs.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Ntfs/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Ntfs.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.OpticalDiscSharing/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LTRData.DiscUtils.Net": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.OpticalDiscSharing.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.OpticalDisk/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LTRData.DiscUtils.Iso9660": "1.0.88",
+          "LTRData.DiscUtils.Udf": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.OpticalDisk.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Streams/1.0.88": {
+        "dependencies": {
+          "LTRData.Extensions": "1.0.23"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Streams.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Transports/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LTRData.DiscUtils.Iscsi": "1.0.88",
+          "LTRData.DiscUtils.Nfs": "1.0.88",
+          "LTRData.DiscUtils.OpticalDisk": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Transports.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Udf/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88",
+          "LTRData.DiscUtils.Iso9660": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Udf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Vdi/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Vdi.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Vhd/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Vhd.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Vhdx/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Vhdx.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Vmdk/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Vmdk.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Wim/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Wim.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.DiscUtils.Xva/1.0.88": {
+        "dependencies": {
+          "LTRData.DiscUtils.Core": "1.0.88"
+        },
+        "runtime": {
+          "lib/net10.0/DiscUtils.Xva.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.88.0"
+          }
+        }
+      },
+      "LTRData.Extensions/1.0.23": {
+        "runtime": {
+          "lib/net10.0/LTRData.Extensions.dll": {
+            "assemblyVersion": "1.0.23.0",
+            "fileVersion": "1.0.23.0"
+          }
+        }
+      },
+      "LTRData.Extensions.Native/1.0.23": {
+        "dependencies": {
+          "LTRData.Extensions": "1.0.23"
+        },
+        "runtime": {
+          "lib/net10.0/LTRData.Extensions.Native.dll": {
+            "assemblyVersion": "1.0.23.0",
+            "fileVersion": "1.0.23.0"
+          }
+        }
+      },
+      "LzfseSharp/2.0.0": {
+        "runtime": {
+          "lib/net10.0/LzfseSharp.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "ArsenalRecon.ImageMounter/3.13.368": {
+        "dependencies": {
+          "ArsenalRecon.ImageMounter.Native": "3.12.355",
+          "LTRData.DiscUtils.Containers": "1.0.88",
+          "LTRData.DiscUtils.Fat": "1.0.88",
+          "LTRData.DiscUtils.Ntfs": "1.0.88",
+          "LTRData.DiscUtils.Transports": "1.0.88",
+          "LTRData.Extensions": "1.0.23",
+          "LTRData.Extensions.Native": "1.0.23"
+        },
+        "runtime": {
+          "Arsenal.ImageMounter.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "3.13.368.0"
+          }
+        }
+      },
+      "Arsenal.ImageMounter/1.0.0.0": {
+        "runtime": {
+          "Arsenal.ImageMounter.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "3.13.368.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "aim_cli/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArsenalRecon.ImageMounter.Native/3.12.355": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oftXpMRXL77Za60o1V12knS2i/oVhClTFnwJjxPNLkTK3D72KY9K9OXkKJ+rcTB62MFQqsaOVaIp0Se6e2ik9g==",
+      "path": "arsenalrecon.imagemounter.native/3.12.355",
+      "hashPath": "arsenalrecon.imagemounter.native.3.12.355.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Containers/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SPtrBIVH/62pBKJOPfYL+MHLFP52NSEsfF/UUSv2EGn0jIcUu0em+dOsZP+oqMz9n8ZbPc9sVJt7oNAWZsXr2w==",
+      "path": "ltrdata.discutils.containers/1.0.88",
+      "hashPath": "ltrdata.discutils.containers.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Core/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5e5TqdnPhaANw+jR24T6ayJ1tHIIb8/kQRqnLXr4U4fNObSqia2MHXQxIlwh0p9a39yR5Wou2lgTiY+1sPKwPg==",
+      "path": "ltrdata.discutils.core/1.0.88",
+      "hashPath": "ltrdata.discutils.core.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Dmg/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VJGrUXQ3KfkNoFy02eV+Y35vIyHsJ3sV6SoQFArGA0roRgp/Pk/olZoapvpoImPSkAVYiCxi4SHmPaMUUIs+pA==",
+      "path": "ltrdata.discutils.dmg/1.0.88",
+      "hashPath": "ltrdata.discutils.dmg.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Fat/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-P+GPLHCdvgsTBn3y2ROWASxLTTogW2i5agxz6v5KnrSelErrekJL80u9pa7PvujRvq3LqesEFsDmai/V+6e7cg==",
+      "path": "ltrdata.discutils.fat/1.0.88",
+      "hashPath": "ltrdata.discutils.fat.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Iscsi/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hZEPkY5fgyUn9h1DsW5VbiWMxkpdBkJPbKeH+LiNufVPE6+d0bXprxRbueDAzBTR6OB63qLZldg/A4ufZQjPMg==",
+      "path": "ltrdata.discutils.iscsi/1.0.88",
+      "hashPath": "ltrdata.discutils.iscsi.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Iso9660/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3pokHFiLXp1EojXtfjeGBGTz0eDmUEljvn68Bc0lxtf3ntL6lhvffDxM2R6G4jUpt/JJvpfM8+BxscEuxJDxPA==",
+      "path": "ltrdata.discutils.iso9660/1.0.88",
+      "hashPath": "ltrdata.discutils.iso9660.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Lvm/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v6zh07D+6I35ceZm7nUy3hULzEBlii+jRRKMfiGyy3OGFXdJ/9UoTWSW8eIgyvCji2JgWUwJlWuL4HnJe3CkWg==",
+      "path": "ltrdata.discutils.lvm/1.0.88",
+      "hashPath": "ltrdata.discutils.lvm.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Net/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AJiTyYLnM4EU7f2KcVScu9I7XSTYQn+ABEDPjrz7t48t1zcuPC9EU0YjLgla+te/cINNbFBVC6ajeGOdxUUkMQ==",
+      "path": "ltrdata.discutils.net/1.0.88",
+      "hashPath": "ltrdata.discutils.net.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Nfs/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SESKnEfsaG2JBVAlcxvGjYbiNspO8WARe9zV8sT+Iq9sCAmhscd06EuJmg3lsTMCJJk8S+dvZ/GympKXJ4qO/Q==",
+      "path": "ltrdata.discutils.nfs/1.0.88",
+      "hashPath": "ltrdata.discutils.nfs.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Ntfs/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v77mQ5D6TcRQQnxJHHn/kibBBt8y0d/KLWPDGRofUYKd2VCtuVO48RzgMIgKF1DumPK6ZGqtB1bDaSYFaAcKTg==",
+      "path": "ltrdata.discutils.ntfs/1.0.88",
+      "hashPath": "ltrdata.discutils.ntfs.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.OpticalDiscSharing/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2/X+WAQ1ibkrLtvvcMPrKU3RCrq8q5E4/pD/s7t2oufJHHdgdSiXqk+tsf2WRYRu2QiPFFUJqK1ySNtIODTE3w==",
+      "path": "ltrdata.discutils.opticaldiscsharing/1.0.88",
+      "hashPath": "ltrdata.discutils.opticaldiscsharing.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.OpticalDisk/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mYRUD+4jXVKFQvSu9NgCBbmXwg9CpjJjAPHJrJGO14sgeIrdOnJE7JXI5BzIgULgwYZDKASARyodj72TX2/jXw==",
+      "path": "ltrdata.discutils.opticaldisk/1.0.88",
+      "hashPath": "ltrdata.discutils.opticaldisk.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Streams/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GmAU/vqUv2ZYhbNy3oo2lDt7Fv2shHXzFbEaSc6K+24z9jTWWEL+X12EaQ6uUGTZ7fMlvTKVIV3/NsRH9I4aOg==",
+      "path": "ltrdata.discutils.streams/1.0.88",
+      "hashPath": "ltrdata.discutils.streams.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Transports/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-97ilzCu/1VjSd3eIhwbsAzb6561MuzyRchiT2eA6uPYfSyd/fH9K/Tk2Z3/wXQjrett3qOmy4aineyZEpVZs7A==",
+      "path": "ltrdata.discutils.transports/1.0.88",
+      "hashPath": "ltrdata.discutils.transports.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Udf/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+nGmJmCgzg84YxCYFgjS8aumSQAh93Tg7tl7XQifHpCPPKZk7C0mC79zOzeon4tdnhIxavBUpFiijbhanMq04g==",
+      "path": "ltrdata.discutils.udf/1.0.88",
+      "hashPath": "ltrdata.discutils.udf.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Vdi/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-26zSfhSxE+bFsfZj+QtPI8U0NfjyT/EkzVg2bu/8RGQqq1Wg9tOcqrdFvzBg1NCgd/0NRxQ8jNezob5BuYLvPg==",
+      "path": "ltrdata.discutils.vdi/1.0.88",
+      "hashPath": "ltrdata.discutils.vdi.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Vhd/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R47rD00CNR6Zg6ccHmBYUb0+pmrujH+OsQ2bAp0SU56mrh0DpzNtLzDA10Omy2Nz979kyFaJWO+UhXo313y9DA==",
+      "path": "ltrdata.discutils.vhd/1.0.88",
+      "hashPath": "ltrdata.discutils.vhd.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Vhdx/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Mdnge5+tSZdLE5ERXICiobVz9a9m+NheWJKBQ52+oi5rRZ9P/HyJPBIcW3yadr94i84NU1flaeouWEvd1P3i+A==",
+      "path": "ltrdata.discutils.vhdx/1.0.88",
+      "hashPath": "ltrdata.discutils.vhdx.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Vmdk/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4WeJXLJ8nkr+82HDNChdukRjn6oP0+KQvtpqZjiK+54WKC/Ad8eNpYFBd3UkMaMcp/tNvFglRhYnKKY16bzjfg==",
+      "path": "ltrdata.discutils.vmdk/1.0.88",
+      "hashPath": "ltrdata.discutils.vmdk.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Wim/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-G7BauvA+oN9wV3oNAGSsg41CEndpaMIqQVxsNULc7j6KjT/SPfK+Vx1uWJ+X9RwaYQyu6lPhGeMRVgKehB/yZA==",
+      "path": "ltrdata.discutils.wim/1.0.88",
+      "hashPath": "ltrdata.discutils.wim.1.0.88.nupkg.sha512"
+    },
+    "LTRData.DiscUtils.Xva/1.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZdTUgpeS7CK5jGs9IPMnzrBa8gdzNvu8W5qTq9MlBZ3U3J0jwEJ/lnDnYWy6S9voNFc0cBfGL9bwgvNIeasiMg==",
+      "path": "ltrdata.discutils.xva/1.0.88",
+      "hashPath": "ltrdata.discutils.xva.1.0.88.nupkg.sha512"
+    },
+    "LTRData.Extensions/1.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K+Lb4/siT7+K50r4kndp5QaJLgupf5zE4qe8QxqwF0uSAiZtodsiFc3+i9IQpkGGMDwi83isG9qYA3JOJrO7UA==",
+      "path": "ltrdata.extensions/1.0.23",
+      "hashPath": "ltrdata.extensions.1.0.23.nupkg.sha512"
+    },
+    "LTRData.Extensions.Native/1.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oe2PC6Lg9dCClWu2NNpSRgHPgVlAhyesl38gtH+VqabSnXihmaNsE8gb9JSA/0Nz/RO/tUnUVANxTJnpnBNm1w==",
+      "path": "ltrdata.extensions.native/1.0.23",
+      "hashPath": "ltrdata.extensions.native.1.0.23.nupkg.sha512"
+    },
+    "LzfseSharp/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qTudTzXqfZfsCX2BRj4OF6TM3npezkz2FlvFI8EAXWHoZ9ESE9yiZJi5LLcRLyQ/uuOY6UgvTxzUAZwdbfawGQ==",
+      "path": "lzfsesharp/2.0.0",
+      "hashPath": "lzfsesharp.2.0.0.nupkg.sha512"
+    },
+    "ArsenalRecon.ImageMounter/3.13.368": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Arsenal.ImageMounter/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

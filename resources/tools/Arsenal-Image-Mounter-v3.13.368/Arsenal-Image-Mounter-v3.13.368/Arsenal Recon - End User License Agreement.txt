@@ -1,0 +1,81 @@
+ARSENAL RECON END USER LICENSE AGREEMENT
+
+Rev. November 2026
+
+Arsenal Consulting, Inc. d/b/a Arsenal Recon (“Arsenal”) licenses its commercial digital forensics tools available at https://ArsenalRecon.com/downloads (the “Software”) on a subscription basis under the terms of this End User License Agreement (the “Agreement”). Your subscription may be in the form of 
+
+* a fee-bearing subscription to the full functionality of the Software (sometimes referred to as “Professional Mode” functionality), 
+* a free subscription to the limited functionality of certain Software (sometimes referred to as “Free Mode” functionality, and as described in its documentation), or
+* a free evaluation or educational subscription to  “Professional Mode” functionality of the Software; 
+
+this Agreement applies to all of these types of subscriptions. THIS AGREEMENT IS A BINDING LEGAL AGREEMENT BETWEEN THE USER AND ARSENAL WITH RESPECT TO THE SOFTWARE.  If you are entering into this Agreement in your individual capacity, you are the User; if you are entering into this Agreement on behalf of a company or other legal entity, that entity is the User. Where the context admits, the use of the terms “you” and “your” herein refer to you as the User.
+
+PLEASE READ THIS AGREEMENT CAREFULLY. BY DOWNLOADING, INSTALLING AND/OR USING THE SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND THAT YOU (AS, OR ON BEHALF OF, THE USER) ARE ENTERING INTO THIS AGREEMENT AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS. 
+
+** This Agreement does NOT pertain to Arsenal Image Mounter’s publicly available source code, APIs (Application Programming Interfaces), and executables found at https://github.com/ArsenalRecon/Arsenal-Image-Mounter and known as “AIM PUBLIC.” **
+
+If you do not agree to be bound by the terms and conditions of this Agreement, CEASE ALL USE OF AND DELETE THE SOFTWARE FROM YOUR SYSTEMS and contact the vendor or Arsenal for information on how to obtain a refund of your subscription price (less shipping, handling, and any applicable taxes except in certain states and countries where shipping, handling and taxes are refundable) at any time during the sixty (60) day period following the date of your subscription purchase.
+
+TERMS AND CONDITIONS
+
+Under this Agreement, each copy of the Software is individually licensed for use on a single workstation and may be installed on only one workstation at a time. You may make one copy of the Software (including all copyright, trademark and proprietary rights notices thereon) for backup purposes only. Your license expires at the end of the subscription term. Before it expires, you may transfer this license to another person or entity, provided that you retain no copies of the Software and the transferee agrees to the terms of this Agreement; the transfer will not extend the subscription term.
+
+You may not (nor may you authorize anyone else to):
+
+* use the Software on a network or across multiple workstations unless you have purchased a subscription for each workstation that can access the Software over that network;
+* use, copy, modify, sell, rent, lend, assign, sublicense, distribute, publish or transfer the Software except and then only to the extent as expressly provided in this Agreement;
+* use the Software as part of a facility management, timesharing, service provider or service bureau arrangement;
+* incorporate or integrate the Software into your or third party software products, whether for distribution or otherwise; or
+* reverse engineer, disassemble, decompile, or make any attempt to discover the source code of the Software, or modify, translate or create derivative works of the Software, any updates, or any part thereof, whether by human, artificial intelligence, machine learning system, neural network, or large language model.
+
+* Additionally, if your subscription is in the form of an evaluation or educational subscription, you may not use the Software in conducting investigations, consulting, or other casework activities.
+
+Any attempt to do any of the above is a violation of this Agreement. If You breach any of these restrictions, this Agreement shall terminate, your license to use the Software also terminates, and you may be subject to prosecution and damages.
+
+The Software (including any accompanying features and services) and documentation  (the “Documentation”) are the property of Arsenal and are protected by copyright law. Your purchase of a subscription transfers no title to the Software itself. Instead, any use of the Software must be made in accordance with the terms of this Agreement. Arsenal reserves all rights not specifically granted herein. 
+
+Arsenal uses third-party services for purchasing and licensing of the Software. Those third-parties are identified on the Arsenal website where you may purchase your subscriptions and their privacy policies govern the use of your information.
+
+Arsenal reserves the right to update the Software at any time, to reflect developments or to correct errors. You will be entitled to receive any such updates that Arsenal makes commercially available during your subscription term. These updates are included within the definition of “Software” and they are licensed under this Agreement.
+
+There may be technological measures in the Software that are designed to prevent unlicensed or illegal use of the Software, including without limitation use beyond the term of the subscription that you have purchased. You agree that Arsenal may use these measures to protect against software piracy and to enforce the terms of this Agreement.
+
+This Agreement is effective until the expiration of your subscription term, unless sooner terminated by you or Arsenal. You may terminate this Agreement at any time by discontinuing all use of the Software and destroying it and all copies thereof. Your rights under this Agreement will terminate automatically without notice from Arsenal if you fail to comply with any term(s) of this Agreement or make the subscription payments due. Upon termination of this Agreement, you shall cease all use of the Software, and destroy all copies, full or partial, of the Software.
+
+YOU EXPRESSLY ACKNOWLEDGE AND AGREE THAT USE OF THE SOFTWARE IS AT YOUR SOLE RISK AND THAT THE ENTIRE RISK AS TO SATISFACTORY QUALITY, PERFORMANCE, ACCURACY AND EFFORT IS WITH YOU. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE AND ANY SERVICES PERFORMED OR PROVIDED BY THE SOFTWARE (“SERVICES”) ARE PROVIDED “AS IS” AND “AS AVAILABLE”, WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, AND ARSENAL HEREBY DISCLAIMS ALL WARRANTIES AND CONDITIONS WITH RESPECT TO THE SOFTWARE AND ANY SERVICES, EITHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES AND/OR CONDITIONS OF MERCHANTABILITY, OF SATISFACTORY QUALITY, OF FITNESS FOR A PARTICULAR PURPOSE, OF ACCURACY, OF QUIET ENJOYMENT, AND NON-INFRINGEMENT OF THIRD PARTY RIGHTS. ARSENAL DOES NOT WARRANT AGAINST INTERFERENCE WITH YOUR ENJOYMENT OF THE SOFTWARE, THAT THE FUNCTIONS CONTAINED IN, OR SERVICES PERFORMED OR PROVIDED BY, THE SOFTWARE WILL MEET YOUR REQUIREMENTS, THAT THE OPERATION OF THE SOFTWARE OR SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT DEFECTS IN THE SOFTWARE OR SERVICES WILL BE CORRECTED. NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY ARSENAL, ITS THIRD-PARTY VENDORS, OR THE AUTHORIZED REPRESENTATIVES OF ANY OF THEM SHALL CREATE A WARRANTY. SHOULD THE SOFTWARE OR SERVICES PROVE DEFECTIVE, YOU ASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION. 
+
+TO THE EXTENT NOT PROHIBITED BY LAW, IN NO EVENT SHALL ARSENAL OR ANY SUPPLIER OR ANY OTHER PERSON INVOLVED IN THE CREATION, PRODUCTION, OR DISTRIBUTION OF THE SOFTWARE BE LIABLE FOR PERSONAL INJURY, OR ANY INCIDENTAL, SPECIAL, INDIRECT, EXEMPLARY, PUNITIVE OR CONSEQUENTIAL DAMAGES WHATSOEVER, INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, LOSS OF DATA, LOSS OF SAVINGS, BUSINESS INTERRUPTION, LOSS OF BUSINESS OR PERSONAL INFORMATION OR ANY OTHER COMMERCIAL DAMAGES OR LOSSES, ARISING OUT OF OR RELATED TO YOUR USE OR INABILITY TO USE THE SOFTWARE OR ITS QUALITY,OR PERFORMANCE, HOWEVER CAUSED, REGARDLESS OF THE THEORY OF LIABILITY (CONTRACT, TORT OR OTHERWISE) AND EVEN IF ARSENAL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. 
+
+In no event shall Arsenal’s total liability to you for all damages (other than as may be required by applicable law in cases involving personal injury) exceed the purchase price of your subscription or, if no subscription fee has been paid, $50. The foregoing limitations will apply even if the above stated remedy fails of its essential purpose. 
+
+The Software is not designed for and is not intended for use in hazardous environments requiring fail-safe (fault-tolerant) performance such as in the operation of nuclear facilities, aircraft navigation or communication systems, air traffic control, weapons or defense systems, life support systems or any other context in which the failure of the Software could lead directly to death, personal injury or severe damage to property or the environment. Arsenal and its licensors and suppliers specifically disclaim any express or implied warranty of the Software’s suitability for these types of activities.
+
+You acknowledge that the Software and related technical data and services (collectively “Controlled Technology”) may be subject to the import and export laws of the United States, specifically the U.S. Export Administration Regulations (EAR), and the laws of any country where Controlled Technology is imported or re-exported. You agree to comply with all relevant laws and will not export any Controlled Technology in contravention of the laws of the United States nor to any prohibited country, entity, or person for which an export license or other governmental approval is required. By using the Software, you represent and warrant that you are not located in any such country or on any such list. USE OR FACILITATION OF THE SOFTWARE IN CONNECTION WITH ANY ACTIVITY INCLUDING, BUT NOT LIMITED TO, THE DESIGN, DEVELOPMENT, DESIGN, MANUFACTURE, PRODUCTION FABRICATION, TRAINING, OR TESTING OF CHEMICAL, BIOLOGICAL, OR NUCLEAR MATERIALS, OR MISSILES, DRONES, OR SPACE LAUNCH VEHICLES CAPABLE OF DELIVERING WEAPONS OF MASS DESTRUCTION IS PROHIBITED.
+
+This Agreement is the entire agreement between you and Arsenal relating to the Software and: (i) supersedes all prior or contemporaneous oral or written communications, proposals, and representations with respect to its subject matter; and (ii) prevails over any conflicting or additional terms of any quote, order, acknowledgment, or similar communications between the parties. Notwithstanding the foregoing, nothing in this Agreement will diminish any rights You may have under existing consumer protection legislation or other applicable laws in your jurisdiction that may not be waived by contract. Arsenal may assign its rights and obligations under this Agreement, without notice, to any affiliate of Arsenal or to any party (or its affiliate) acquiring Arsenal (or any affiliate of Arsenal to which this Agreement has been assigned) or acquiring all or substantially all of the assets to which this Agreement applies. All updates or new versions of the Software which may be received by you from Arsenal shall also be governed by this Agreement. This Agreement and your use of the Software shall be construed, interpreted and governed by the laws of the State of Massachusetts. Your use of the Software may also be subject to other local, state, national, or international laws. If any provision of this Agreement is found void or unenforceable, it will not affect the validity of the rest of this Agreement. The disclaimers of warranties and damages and limitations on liability shall survive termination. This Agreement may only be modified by the Documentation or by a written document that has been signed by both you and Arsenal. Headings and captions are for convenience only and are not to be used in the interpretation of this Agreement.
+
+ADDITIONAL TERMS AND CONDITIONS APPLICABLE TO U.S. GOVERNMENT USERS
+
+The Software and Documentation: 
+
+* were developed with no government funds and
+* are trade secrets of Arsenal for all purposes of the Freedom of Information Act and other applicable laws, rules and regulations.
+
+The Software and Documentation are provided with RESTRICTED RIGHTS. Use, duplication or disclosure by the Government is subject to restrictions as set forth in subparagraph (c)(1)(ii) of The Rights In Technical Data and Computer Software Clause at 52.227-7013. The Software and Documentation are “Commercial Items”, as that term is defined at 48 C.F.R. §2.101, consisting of “Commercial Computer Software” and “Commercial Computer Software Documentation”, as such terms are used in 48 C.F.R. §12.212 or 48 C.F.R. §227.7202, as applicable. Consistent with 48 C.F.R. §12.212 or 48 C.F.R. §227.7202-1 through 227.7202-4, as applicable, the Commercial Computer Software and Commercial Computer Software Documentation are being licensed to U.S. Government Users (a) only as Commercial Items, and (b) with only those rights as are granted to all other Users pursuant to the terms and conditions herein. 
+
+Unpublished-rights reserved under the copyright laws of the United States.
+
+US Government Agencies Bound By Defense Federal Acquisition Regulations. FAR 552.232-39 Unenforceability of Unauthorized Obligations (FAR Deviation) (February 2018) and FAR 552.232-78 Commercial Supplier Agreements – Unenforceable Clauses (February 2018) are incorporated herein by reference.
+
+***
+
+CONTACT: 	
+
+Arsenal Consulting, Inc.
+15 Richardson Avenue, Unit 1
+Wakefield, Massachusetts 01880
+
+Tel (617) ARSENAL or (617) 277-3625
+Email sales@ArsenalRecon.com
+
+

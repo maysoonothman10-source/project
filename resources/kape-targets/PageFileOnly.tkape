@@ -1,0 +1,12 @@
+Description: Windows Pagefile Only
+Author: AegisDFIR
+Version: 1.0
+Id: 84f2a3dd-04cd-4c84-a447-21b42f036318
+RecreateDirectories: true
+Targets:
+    -
+        Name: pagefile.sys
+        Category: Memory
+        Path: C:\
+        FileMask: pagefile.sys
+        AlwaysAddToQueue: true
